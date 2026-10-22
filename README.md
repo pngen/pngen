@@ -1,6 +1,6 @@
 # Paul Ngen
 
-Principal Systems Engineer, Founder and Chief Architect of Summon Software Labs, building open-source accelerated-computing infrastructure, runtime systems, AI systems architecture, and runtime governance.
+Principal Systems Engineer and Founder of Summon Software Labs, building open-source accelerated-computing infrastructure, runtime systems, AI systems architecture, and runtime governance.
 
 My work focuses on decomposing complex accelerated infrastructure into explicit, vendor-neutral runtime boundaries with deterministic ownership, authority, lifecycle, recovery, provenance, and evidence.
 
