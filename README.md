@@ -52,7 +52,7 @@ Applicable accelerator paths have been validated on real NVIDIA RTX 5090 / CUDA 
 
 ### [Atomistic Execution Governance](https://github.com/summonlabs/.github/blob/main/profile/execution-governance.md)
 
-Atomistic Governance covers AIGOS, the open-source AI Governance Operating System foundation beneath AGIOS, and the AIGOS supervisor daemon `aigosd`.
+Atomistic Execution Governance covers AIGOS, the open-source AI Governance Operating System foundation beneath AGIOS, and the AIGOS supervisor daemon `aigosd`.
 
 AIGOS provides deterministic, policy-bounded, auditable runtime control over intelligence execution, including authority, jurisdiction, cost attribution, formal assurance, lifecycle, and liability.
 
